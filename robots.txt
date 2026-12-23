@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lightingcopy.github.io/ai-pharma-bd-watch/sitemap.xml
